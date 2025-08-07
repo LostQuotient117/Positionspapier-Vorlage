@@ -1,0 +1,55 @@
+# ------------------------------------------------------------------------------
+# LaTeX: Build- und Hilfsdateien (automatisch generiert, sollten ignoriert werden)
+# ------------------------------------------------------------------------------
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.cb
+*.cb2
+*.dvi
+*.fdb_latexmkgit
+*.fdb_latexmk
+*.fls
+*.fmt
+*.fot
+*.log
+*.lof
+*.lot
+*.nav
+*.out
+*.out.ps
+*.ps
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+*.bbl-SAVE-ERROR
+*.bcf-SAVE-ERROR
+
+# Minted: Temp-Dateien von Code-Highlighting
+minted-*
+
+# Minted output
+_minted/
+
+# ------------------------------------------------------------------------------
+# Editor-/IDE-spezifische Dateien
+# ------------------------------------------------------------------------------
+*~
+*.swp
+*.bak
+*.tmp
+*.backup
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------------------------------------------------------------
+# Optionale Ausgabeverzeichnisse (wenn du build/output-Folder verwendest)
+# ------------------------------------------------------------------------------
+build/
+output/
